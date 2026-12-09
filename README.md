@@ -21,7 +21,6 @@
 
 <p align="center">
   <a href="https://github.com/grcpils/tarkov-stashboard-releases/releases/latest"><img src="https://img.shields.io/github/v/release/grcpils/tarkov-stashboard-releases?label=version&color=c8a24a" alt="Latest version" /></a>
-  <a href="https://github.com/grcpils/tarkov-stashboard-releases/releases"><img src="https://img.shields.io/github/downloads/grcpils/tarkov-stashboard-releases/total?color=4caf50" alt="Downloads" /></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4" alt="Windows 10 and 11" />
   <img src="https://img.shields.io/badge/language-English%20%7C%20Fran%C3%A7ais-555" alt="English and French" />
 </p>
