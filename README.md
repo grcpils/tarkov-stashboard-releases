@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/overview.png" alt="Overview: active quests, maps to play, items to keep, Kappa and story progress" />
+  <img src="screenshots/1.6/overview.png" alt="Overview: active quests, maps to play, items to keep, Kappa and story progress" />
 </p>
 
 <p align="center">
@@ -70,28 +70,28 @@ And also: **PvE and PvP tracked separately**, **English and French** (quest, ite
 
 <table>
   <tr>
-    <td width="50%"><img src="screenshots/quests.png" alt="Quest list with filters by trader and status" /><br /><sub><b>Quests</b>: filter by trader, map and status</sub></td>
-    <td width="50%"><img src="screenshots/quest.png" alt="Quest page with objectives and the wiki guide" /><br /><sub><b>Quest page</b>: objectives, keys and the wiki guide side by side</sub></td>
+    <td width="50%"><img src="screenshots/1.6/quests.png" alt="Quest list with filters by trader and status" /><br /><sub><b>Quests</b>: filter by trader, map and status</sub></td>
+    <td width="50%"><img src="screenshots/1.6/quest.png" alt="Quest page with objectives and the wiki guide" /><br /><sub><b>Quest page</b>: objectives, keys and the wiki guide side by side</sub></td>
   </tr>
   <tr>
-    <td><img src="screenshots/maps.png" alt="Interactive Customs map with quest markers, extracts and transits" /><br /><sub><b>Maps</b>: quest markers, extracts, transits and bosses</sub></td>
-    <td><img src="screenshots/mini-map.png" alt="Small always-on-top map window" /><br /><sub><b>Mini map</b>: stays on top and follows your raid</sub></td>
+    <td><img src="screenshots/1.6/maps.png" alt="Interactive Customs map with quest markers, extracts and transits" /><br /><sub><b>Maps</b>: quest markers, extracts, transits and bosses</sub></td>
+    <td><img src="screenshots/1.6/mini-map.png" alt="Small always-on-top map window" /><br /><sub><b>Mini map</b>: stays on top and follows your raid</sub></td>
   </tr>
   <tr>
-    <td><img src="screenshots/story.png" alt="Story chapters with steps and wiki images" /><br /><sub><b>Story</b>: every chapter, step by step</sub></td>
-    <td><img src="screenshots/endings.png" alt="Decision tree of the four endings" /><br /><sub><b>Endings</b>: the route to each ending</sub></td>
+    <td><img src="screenshots/1.6/story.png" alt="Story chapters with steps and wiki images" /><br /><sub><b>Story</b>: every chapter, step by step</sub></td>
+    <td><img src="screenshots/1.6/endings.png" alt="Decision tree of the four endings" /><br /><sub><b>Endings</b>: the route to each ending</sub></td>
   </tr>
   <tr>
-    <td><img src="screenshots/hideout.png" alt="Top-down plan of the Hideout" /><br /><sub><b>Hideout</b>: what you can build right now</sub></td>
-    <td><img src="screenshots/keep-list.png" alt="Keep list with item quantities" /><br /><sub><b>Keep list</b>: every item your quests and Hideout need</sub></td>
+    <td><img src="screenshots/1.6/hideout.png" alt="Top-down plan of the Hideout" /><br /><sub><b>Hideout</b>: what you can build right now</sub></td>
+    <td><img src="screenshots/1.6/keep-list.png" alt="Keep list with item quantities" /><br /><sub><b>Keep list</b>: every item your quests and Hideout need</sub></td>
   </tr>
   <tr>
-    <td><img src="screenshots/kappa.png" alt="Kappa tracker with requirements and Collector items" /><br /><sub><b>Kappa</b>: requirements and Collector items</sub></td>
-    <td><img src="screenshots/bosses.png" alt="Gallery of the bosses of Tarkov" /><br /><sub><b>Bosses</b>: spawns, guards and loot</sub></td>
+    <td><img src="screenshots/1.6/kappa.png" alt="Kappa tracker with requirements and Collector items" /><br /><sub><b>Kappa</b>: requirements and Collector items</sub></td>
+    <td><img src="screenshots/1.6/bosses.png" alt="Gallery of the bosses of Tarkov" /><br /><sub><b>Bosses</b>: spawns, guards and loot</sub></td>
   </tr>
   <tr>
-    <td><img src="screenshots/prices.png" alt="Item prices at traders and on the flea market" /><br /><sub><b>Prices</b>: traders and flea market</sub></td>
-    <td><img src="screenshots/cultist.png" alt="Cultist Circle calculator and recipes" /><br /><sub><b>Cultist Circle</b>: calculator and known recipes</sub></td>
+    <td><img src="screenshots/1.6/prices.png" alt="Item prices at traders and on the flea market" /><br /><sub><b>Prices</b>: traders and flea market</sub></td>
+    <td><img src="screenshots/1.6/cultist.png" alt="Cultist Circle calculator and recipes" /><br /><sub><b>Cultist Circle</b>: calculator and known recipes</sub></td>
   </tr>
 </table>
 
